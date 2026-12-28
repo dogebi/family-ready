@@ -1,0 +1,18 @@
+{
+  "name": "family-ready",
+  "version": "1.0.0",
+  "description": "Four-language, browser-only family emergency Q&A planner. Korean, Chinese, Japanese and English. Six guided steps, water/meal gap calculation, immediate-hazard guidance, contact card, local saving, print/PDF, JSON download, curated searchable Q&A and offline shell.",
+  "main": "app.js",
+  "scripts": {
+    "test": "playwright test",
+    "start": "python -m http.server 8788 --bind 127.0.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  },
+  "private": true
+}
